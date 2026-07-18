@@ -1,0 +1,627 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3872228,
+          34.2013881
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-d5895e8ce0",
+        "file_name": "1 (1).jpg",
+        "timestamp": "2026-07-10T06:30:00",
+        "gps_error_m": 0.34,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P00",
+        "gps_snapped_panel_id": "R00-P00",
+        "spatial_conflict": false,
+        "condition": "dirty",
+        "confidence": 0.98,
+        "cleaning_priority_score": 68,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-d5895e8ce0.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3871868,
+          34.2013885
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-4acef10000",
+        "file_name": "1 (10).jpg",
+        "timestamp": "2026-07-10T06:30:12",
+        "gps_error_m": 1.07,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P01",
+        "gps_snapped_panel_id": "R00-P02",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.85,
+        "cleaning_priority_score": 57,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-4acef10000.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3872009,
+          34.2013883
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-210926d82c",
+        "file_name": "1 (11).jpg",
+        "timestamp": "2026-07-10T06:30:24",
+        "gps_error_m": 2.25,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P02",
+        "gps_snapped_panel_id": "R00-P01",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.8,
+        "cleaning_priority_score": 53,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-210926d82c.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3871592,
+          34.2013945
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-f89cecce95",
+        "file_name": "1 (2).jpg",
+        "timestamp": "2026-07-10T06:30:36",
+        "gps_error_m": 0.64,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P03",
+        "gps_snapped_panel_id": "R00-P03",
+        "spatial_conflict": false,
+        "condition": "uncertain",
+        "confidence": 0.44,
+        "cleaning_priority_score": 20,
+        "priority_band": "low",
+        "recommended_action": "requeue_recapture",
+        "annotated_image_path": "outputs/annotated/IMG-f89cecce95.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged",
+          "glare"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3871312,
+          34.2013871
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-3c2447546f",
+        "file_name": "1 (3).jpg",
+        "timestamp": "2026-07-10T06:30:48",
+        "gps_error_m": 0.37,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P04",
+        "gps_snapped_panel_id": "R00-P04",
+        "spatial_conflict": false,
+        "condition": "clean",
+        "confidence": 0.82,
+        "cleaning_priority_score": 12,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-3c2447546f.jpg",
+        "detected_issues": [
+          "dirty"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870924,
+          34.2013931
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-b2de92ec28",
+        "file_name": "1 (4).jpg",
+        "timestamp": "2026-07-10T06:31:00",
+        "gps_error_m": 1.78,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P05",
+        "gps_snapped_panel_id": "R00-P06",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.95,
+        "cleaning_priority_score": 66,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-b2de92ec28.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870879,
+          34.2013988
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-4340989b79",
+        "file_name": "1 (5).jpg",
+        "timestamp": "2026-07-10T06:31:12",
+        "gps_error_m": 1.0,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P06",
+        "gps_snapped_panel_id": "R00-P06",
+        "spatial_conflict": false,
+        "condition": "dirty",
+        "confidence": 0.87,
+        "cleaning_priority_score": 59,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-4340989b79.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870845,
+          34.2013801
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-572fa34e28",
+        "file_name": "1 (6).jpg",
+        "timestamp": "2026-07-10T06:31:24",
+        "gps_error_m": 1.88,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P07",
+        "gps_snapped_panel_id": "R00-P06",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.96,
+        "cleaning_priority_score": 67,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-572fa34e28.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870249,
+          34.2013933
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-3df3f59773",
+        "file_name": "1 (7).jpg",
+        "timestamp": "2026-07-10T06:31:36",
+        "gps_error_m": 2.0,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P08",
+        "gps_snapped_panel_id": "R00-P09",
+        "spatial_conflict": true,
+        "condition": "damaged",
+        "confidence": 0.9,
+        "cleaning_priority_score": 93,
+        "priority_band": "critical",
+        "recommended_action": "flag_for_technician",
+        "annotated_image_path": "outputs/annotated/IMG-3df3f59773.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870262,
+          34.2013906
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-9d7faaf0f3",
+        "file_name": "1 (8).jpg",
+        "timestamp": "2026-07-10T06:31:48",
+        "gps_error_m": 0.17,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P09",
+        "gps_snapped_panel_id": "R00-P09",
+        "spatial_conflict": false,
+        "condition": "uncertain",
+        "confidence": 0.45,
+        "cleaning_priority_score": 20,
+        "priority_band": "low",
+        "recommended_action": "requeue_recapture",
+        "annotated_image_path": "outputs/annotated/IMG-9d7faaf0f3.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870265,
+          34.2013972
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-2293d253a0",
+        "file_name": "1 (1).jpg",
+        "timestamp": "2026-07-10T06:32:00",
+        "gps_error_m": 2.32,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P10",
+        "gps_snapped_panel_id": "R00-P09",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.85,
+        "cleaning_priority_score": 57,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-2293d253a0.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3869731,
+          34.2013858
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-eb7e2aba7b",
+        "file_name": "1 (10).jpg",
+        "timestamp": "2026-07-10T06:32:12",
+        "gps_error_m": 0.87,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 0,
+        "panel_id": "R00-P11",
+        "gps_snapped_panel_id": "R00-P11",
+        "spatial_conflict": false,
+        "condition": "clean",
+        "confidence": 0.87,
+        "cleaning_priority_score": 14,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-eb7e2aba7b.jpg",
+        "detected_issues": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.386985,
+          34.2014287
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-3cb3edd2ab",
+        "file_name": "1 (11).jpg",
+        "timestamp": "2026-07-10T06:33:54",
+        "gps_error_m": 1.36,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P11",
+        "gps_snapped_panel_id": "R01-P11",
+        "spatial_conflict": false,
+        "condition": "clean",
+        "confidence": 0.9,
+        "cleaning_priority_score": 15,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-3cb3edd2ab.jpg",
+        "detected_issues": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3869987,
+          34.201422
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-924d36991d",
+        "file_name": "1 (12).jpg",
+        "timestamp": "2026-07-10T06:34:06",
+        "gps_error_m": 0.68,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P10",
+        "gps_snapped_panel_id": "R01-P10",
+        "spatial_conflict": false,
+        "condition": "clean",
+        "confidence": 0.97,
+        "cleaning_priority_score": 17,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-924d36991d.jpg",
+        "detected_issues": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870426,
+          34.2014275
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-a82a7ebf8a",
+        "file_name": "1 (13).jpg",
+        "timestamp": "2026-07-10T06:34:18",
+        "gps_error_m": 2.04,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P09",
+        "gps_snapped_panel_id": "R01-P08",
+        "spatial_conflict": true,
+        "condition": "clean",
+        "confidence": 0.92,
+        "cleaning_priority_score": 15,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-a82a7ebf8a.jpg",
+        "detected_issues": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870709,
+          34.2014246
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-2ad4dcf534",
+        "file_name": "1 (14).jpg",
+        "timestamp": "2026-07-10T06:34:30",
+        "gps_error_m": 2.43,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P08",
+        "gps_snapped_panel_id": "R01-P07",
+        "spatial_conflict": true,
+        "condition": "clean",
+        "confidence": 0.79,
+        "cleaning_priority_score": 11,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-2ad4dcf534.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870778,
+          34.20139
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-8a26e2d081",
+        "file_name": "1 (15).jpg",
+        "timestamp": "2026-07-10T06:34:42",
+        "gps_error_m": 3.14,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P07",
+        "gps_snapped_panel_id": "R00-P07",
+        "spatial_conflict": true,
+        "condition": "uncertain",
+        "confidence": 0.4,
+        "cleaning_priority_score": 18,
+        "priority_band": "low",
+        "recommended_action": "requeue_recapture",
+        "annotated_image_path": "outputs/annotated/IMG-8a26e2d081.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3870754,
+          34.2014046
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-a6e3ffaf85",
+        "file_name": "1 (16).jpg",
+        "timestamp": "2026-07-10T06:34:54",
+        "gps_error_m": 1.9,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P06",
+        "gps_snapped_panel_id": "R01-P07",
+        "spatial_conflict": true,
+        "condition": "dirty",
+        "confidence": 0.85,
+        "cleaning_priority_score": 57,
+        "priority_band": "high",
+        "recommended_action": "schedule_cleaning",
+        "annotated_image_path": "outputs/annotated/IMG-a6e3ffaf85.jpg",
+        "detected_issues": [
+          "dirty",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3871312,
+          34.2014259
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-e01087e906",
+        "file_name": "1 (17).jpg",
+        "timestamp": "2026-07-10T06:35:06",
+        "gps_error_m": 2.08,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P05",
+        "gps_snapped_panel_id": "R01-P04",
+        "spatial_conflict": true,
+        "condition": "clean",
+        "confidence": 0.88,
+        "cleaning_priority_score": 14,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-e01087e906.jpg",
+        "detected_issues": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.3871494,
+          34.2014284
+        ]
+      },
+      "properties": {
+        "image_id": "IMG-f7b1c7c9d8",
+        "file_name": "1 (18).jpg",
+        "timestamp": "2026-07-10T06:35:18",
+        "gps_error_m": 1.97,
+        "robot_id": "TATABOT-07",
+        "mission_id": "MSN-2026-07-10-01",
+        "panel_row": 1,
+        "panel_id": "R01-P04",
+        "gps_snapped_panel_id": "R01-P03",
+        "spatial_conflict": true,
+        "condition": "clean",
+        "confidence": 0.89,
+        "cleaning_priority_score": 14,
+        "priority_band": "low",
+        "recommended_action": "no_action",
+        "annotated_image_path": "outputs/annotated/IMG-f7b1c7c9d8.jpg",
+        "detected_issues": []
+      }
+    }
+  ]
+}
