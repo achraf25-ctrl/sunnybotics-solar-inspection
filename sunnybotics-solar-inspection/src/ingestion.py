@@ -57,13 +57,14 @@ def ingest_folder(folder: str) -> List[IngestedImage]:
         raise FileNotFoundError(f"Ingestion folder does not exist: {folder}")
 
     images: List[IngestedImage] = []
-    for root, _dirs, files in os.walk(folder_path):
+    for root, dirs, files in os.walk(folder_path):
+        dirs.sort()
         for name in sorted(files):
             ext = Path(name).suffix.lower()
             if ext not in VALID_EXTENSIONS:
                 continue
             full_path = Path(root) / name
-            rel_path = str(full_path.relative_to(folder_path))
+            rel_path = full_path.relative_to(folder_path).as_posix()
             image_id = _make_image_id(rel_path)
 
             readable, err, size = True, "", 0

@@ -82,3 +82,14 @@ def test_faults_are_never_scheduled_for_cleaning():
     for level in ("low", "medium", "high", "critical"):
         assert decide_action("damaged", level) == "flag_for_technician"
         assert decide_action("glare", level) == "requeue_recapture"
+
+
+def test_nested_inputs_have_portable_ids_and_stable_order(tmp_path):
+    from src.ingestion import _make_image_id
+
+    for name in ("z", "a"):
+        (tmp_path / name).mkdir()
+        (tmp_path / name / "panel.png").touch()
+    assert [img.image_id for img in ingest_folder(tmp_path)] == [
+        _make_image_id("a/panel.png"), _make_image_id("z/panel.png")
+    ]
