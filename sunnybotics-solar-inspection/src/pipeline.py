@@ -34,6 +34,10 @@ from src.export import write_csv, write_geojson, write_json
 
 
 def run_pipeline(input_dir: str, output_dir: str, panels_per_row: int = 12, limit: int | None = None):
+    if panels_per_row < 1:
+        raise ValueError("panels_per_row must be positive")
+    if limit is not None and limit < 1:
+        raise ValueError("limit must be positive")
     t0 = time.time()
     print(f"[1/6] Ingesting images from {input_dir} ...")
     images = ingest_folder(input_dir)

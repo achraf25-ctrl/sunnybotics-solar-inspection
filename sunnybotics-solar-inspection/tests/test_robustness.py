@@ -65,3 +65,20 @@ if __name__ == "__main__":
     test_invalid_coordinates_handled_by_nearest_grid_cell()
     test_ingest_folder_raises_clear_error_on_missing_folder()
     print("All robustness tests passed.")
+
+
+def test_invalid_grid_and_limit_fail_before_reading_images(tmp_path):
+    import pytest
+    from src.pipeline import run_pipeline
+
+    for settings in (dict(panels_per_row=0), dict(limit=-1), dict(limit=0)):
+        with pytest.raises(ValueError, match="positive"):
+            run_pipeline("missing", str(tmp_path), **settings)
+
+
+def test_faults_are_never_scheduled_for_cleaning():
+    from src.decision import decide_action
+
+    for level in ("low", "medium", "high", "critical"):
+        assert decide_action("damaged", level) == "flag_for_technician"
+        assert decide_action("glare", level) == "requeue_recapture"
